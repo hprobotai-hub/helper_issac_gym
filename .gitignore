@@ -1,0 +1,20 @@
+# NVIDIA Isaac Gym proprietary package/examples - do not distribute (see LICENSE.txt)
+isaacgym/
+isaacgym.egg-info/
+examples/
+setup.py
+LICENSE.txt
+rlgpu_conda_env.yml
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / local tool config
+.vscode/
+.claude/
+
+# Generated debug artifacts / old code snapshots
+delivery_project/debug/
+delivery_project/Old_files/
+delivery_project/map/
